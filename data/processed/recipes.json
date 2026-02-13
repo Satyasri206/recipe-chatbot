@@ -1,0 +1,1277 @@
+[
+  {
+    "name": "balu shahi",
+    "ingredients": "maida flour, yogurt, oil, sugar",
+    "instructions": ""
+  },
+  {
+    "name": "boondi",
+    "ingredients": "gram flour, ghee, sugar",
+    "instructions": ""
+  },
+  {
+    "name": "gajar ka halwa",
+    "ingredients": "carrots, milk, sugar, ghee, cashews, raisins",
+    "instructions": ""
+  },
+  {
+    "name": "ghevar",
+    "ingredients": "flour, ghee, kewra, milk, clarified butter, sugar, almonds, pistachio, saffron, green cardamom",
+    "instructions": ""
+  },
+  {
+    "name": "gulab jamun",
+    "ingredients": "milk powder, plain flour, baking powder, ghee, milk, sugar, water, rose water",
+    "instructions": ""
+  },
+  {
+    "name": "imarti",
+    "ingredients": "sugar syrup, lentil flour",
+    "instructions": ""
+  },
+  {
+    "name": "jalebi",
+    "ingredients": "maida, corn flour, baking soda, vinegar, curd, water, turmeric, saffron, cardamom",
+    "instructions": ""
+  },
+  {
+    "name": "kaju katli",
+    "ingredients": "cashews, ghee, cardamom, sugar",
+    "instructions": ""
+  },
+  {
+    "name": "kalakand",
+    "ingredients": "milk, cottage cheese, sugar",
+    "instructions": ""
+  },
+  {
+    "name": "kheer",
+    "ingredients": "milk, rice, sugar, dried fruits",
+    "instructions": ""
+  },
+  {
+    "name": "laddu",
+    "ingredients": "gram flour, ghee, sugar",
+    "instructions": ""
+  },
+  {
+    "name": "lassi",
+    "ingredients": "yogurt, milk, nuts, sugar",
+    "instructions": ""
+  },
+  {
+    "name": "nankhatai",
+    "ingredients": "refined flour, besan, ghee, powdered sugar, yoghurt, green cardamom",
+    "instructions": ""
+  },
+  {
+    "name": "petha",
+    "ingredients": "firm white pumpkin, sugar, kitchen lime, alum powder",
+    "instructions": ""
+  },
+  {
+    "name": "phirni",
+    "ingredients": "rice, sugar, nuts",
+    "instructions": ""
+  },
+  {
+    "name": "rabri",
+    "ingredients": "condensed milk, sugar, spices, nuts",
+    "instructions": ""
+  },
+  {
+    "name": "sheera",
+    "ingredients": "semolina, ghee, nuts, milk",
+    "instructions": ""
+  },
+  {
+    "name": "singori",
+    "ingredients": "khoa, coconut, molu leaf",
+    "instructions": ""
+  },
+  {
+    "name": "sohan halwa",
+    "ingredients": "corn flour, ghee, dry fruits",
+    "instructions": ""
+  },
+  {
+    "name": "sohan papdi",
+    "ingredients": "gram flour, ghee, sugar, milk, cardamom",
+    "instructions": ""
+  },
+  {
+    "name": "chhena jalebi",
+    "ingredients": "chhena, sugar, ghee",
+    "instructions": ""
+  },
+  {
+    "name": "chhena kheeri",
+    "ingredients": "chhena, sugar, milk",
+    "instructions": ""
+  },
+  {
+    "name": "chhena poda",
+    "ingredients": "sugar, chenna cheese",
+    "instructions": ""
+  },
+  {
+    "name": "cham cham",
+    "ingredients": "flour, cream, sugar, saffron, lemon juice, coconut flakes",
+    "instructions": ""
+  },
+  {
+    "name": "kheer sagar",
+    "ingredients": "chenna, condensed milk, sugar, saffron, cardamom",
+    "instructions": ""
+  },
+  {
+    "name": "ledikeni",
+    "ingredients": "chhena, sugar, ghee",
+    "instructions": ""
+  },
+  {
+    "name": "lyangcha",
+    "ingredients": "flour, fried milk power, sugar syrup",
+    "instructions": ""
+  },
+  {
+    "name": "malapua",
+    "ingredients": "yoghurt, refined flour, ghee, fennel seeds",
+    "instructions": ""
+  },
+  {
+    "name": "mihidana",
+    "ingredients": "besan flour, sugar, ghee",
+    "instructions": ""
+  },
+  {
+    "name": "misti doi",
+    "ingredients": "milk, jaggery",
+    "instructions": ""
+  },
+  {
+    "name": "pantua",
+    "ingredients": "chhena, sugar, ghee, flour",
+    "instructions": ""
+  },
+  {
+    "name": "pithe",
+    "ingredients": "rice flour, wheat flour",
+    "instructions": ""
+  },
+  {
+    "name": "rasabali",
+    "ingredients": "chenna, sweetened milk",
+    "instructions": ""
+  },
+  {
+    "name": "ras malai",
+    "ingredients": "chhena, reduced milk, pistachio",
+    "instructions": ""
+  },
+  {
+    "name": "rasgulla",
+    "ingredients": "chhena, sugar, cardamom",
+    "instructions": ""
+  },
+  {
+    "name": "sandesh",
+    "ingredients": "milk, sugar, saffron, cardamom",
+    "instructions": ""
+  },
+  {
+    "name": "adhirasam",
+    "ingredients": "rice flour, jaggery, ghee, vegetable oil, elachi",
+    "instructions": ""
+  },
+  {
+    "name": "ariselu",
+    "ingredients": "rice flour, jaggery, ghee",
+    "instructions": ""
+  },
+  {
+    "name": "bandar laddu",
+    "ingredients": "besan, jaggery, cardamom powder, ghee, cashews and raisins, jaggery syrup, sugar",
+    "instructions": ""
+  },
+  {
+    "name": "chikki",
+    "ingredients": "peanuts, jaggery",
+    "instructions": ""
+  },
+  {
+    "name": "dharwad pedha",
+    "ingredients": "milk, sugar, dharwadi buffalo milk",
+    "instructions": ""
+  },
+  {
+    "name": "double ka meetha",
+    "ingredients": "loaf bread, milk",
+    "instructions": ""
+  },
+  {
+    "name": "gavvalu",
+    "ingredients": "rice flour, sugar, salt, ghee, semolina",
+    "instructions": ""
+  },
+  {
+    "name": "kakinada khaja",
+    "ingredients": "wheat flour, sugar",
+    "instructions": ""
+  },
+  {
+    "name": "kuzhi paniyaram",
+    "ingredients": "black lentils, rice",
+    "instructions": ""
+  },
+  {
+    "name": "mysore pak",
+    "ingredients": "besan flour, semolina, mung bean, jaggery, coconut, skimmed milk powder, sugar, ghee",
+    "instructions": ""
+  },
+  {
+    "name": "obbattu holige",
+    "ingredients": "maida flour, turmeric, coconut, chickpeas, jaggery, ghee, cardamom",
+    "instructions": ""
+  },
+  {
+    "name": "palathalikalu",
+    "ingredients": "rice flour, milk",
+    "instructions": ""
+  },
+  {
+    "name": "poornalu",
+    "ingredients": "chana dal, jaggery",
+    "instructions": ""
+  },
+  {
+    "name": "pongal",
+    "ingredients": "rice, jaggery, cashews, ghee",
+    "instructions": ""
+  },
+  {
+    "name": "pootharekulu",
+    "ingredients": "rice flour, powdered sugar, ghee",
+    "instructions": ""
+  },
+  {
+    "name": "qubani ka meetha",
+    "ingredients": "apricots, sugar syrup",
+    "instructions": ""
+  },
+  {
+    "name": "sheer korma",
+    "ingredients": "vermicelli pudding, milk",
+    "instructions": ""
+  },
+  {
+    "name": "unni appam",
+    "ingredients": "rice flour, banana, jaggery, coconut",
+    "instructions": ""
+  },
+  {
+    "name": "kajjikaya",
+    "ingredients": "rice flour, jaggery, coconut",
+    "instructions": ""
+  },
+  {
+    "name": "anarsa",
+    "ingredients": "rice flour, jaggery, khus-khus seeds",
+    "instructions": ""
+  },
+  {
+    "name": "basundi",
+    "ingredients": "sugar, milk, nuts",
+    "instructions": ""
+  },
+  {
+    "name": "dhondas",
+    "ingredients": "cucumber, rava",
+    "instructions": ""
+  },
+  {
+    "name": "doodhpak",
+    "ingredients": "milk, rice, sugar, dry fruits",
+    "instructions": ""
+  },
+  {
+    "name": "mahim halwa",
+    "ingredients": "semolina, sugar",
+    "instructions": ""
+  },
+  {
+    "name": "modak",
+    "ingredients": "rice flour, coconut, jaggery",
+    "instructions": ""
+  },
+  {
+    "name": "shankarpali",
+    "ingredients": "sugar, ghee, maida flour, semolina",
+    "instructions": ""
+  },
+  {
+    "name": "shrikhand",
+    "ingredients": "curd, sugar, saffron, cardamom",
+    "instructions": ""
+  },
+  {
+    "name": "sutar feni",
+    "ingredients": "maida, sugar, ghee",
+    "instructions": ""
+  },
+  {
+    "name": "maach jhol",
+    "ingredients": "fish, potol, tomato, chillies, ginger, garlic",
+    "instructions": ""
+  },
+  {
+    "name": "pork bharta",
+    "ingredients": "boiled pork, onions, chillies, ginger and garlic",
+    "instructions": ""
+  },
+  {
+    "name": "chak hao kheer",
+    "ingredients": "rice, milk, sugar, cardamom",
+    "instructions": ""
+  },
+  {
+    "name": "galho",
+    "ingredients": "rice, axone, salt, water, chillies, pork",
+    "instructions": ""
+  },
+  {
+    "name": "aloo gobi",
+    "ingredients": "cauliflower, potato, garam masala, turmeric, curry leaves",
+    "instructions": ""
+  },
+  {
+    "name": "aloo tikki",
+    "ingredients": "rice flour, potato, bread crumbs, garam masala, salt",
+    "instructions": ""
+  },
+  {
+    "name": "aloo matar",
+    "ingredients": "potato, peas, chillies, ginger, garam masala, garlic",
+    "instructions": ""
+  },
+  {
+    "name": "aloo methi",
+    "ingredients": "potato, fenugreek leaves, chillies, salt, oil",
+    "instructions": ""
+  },
+  {
+    "name": "aloo shimla mirch",
+    "ingredients": "potato, shimla mirch, garam masala, amchur powder, salt",
+    "instructions": ""
+  },
+  {
+    "name": "bhatura",
+    "ingredients": "chole, rava, yogurt, plain flour, baking soda",
+    "instructions": ""
+  },
+  {
+    "name": "bhindi masala",
+    "ingredients": "ladies finger, garam masala, kasuri methi, tomatoes, chili powder",
+    "instructions": ""
+  },
+  {
+    "name": "biryani",
+    "ingredients": "chicken thighs, basmati rice, star anise, sweet, green chillies",
+    "instructions": ""
+  },
+  {
+    "name": "butter chicken",
+    "ingredients": "chicken, greek yogurt, cream, garam masala powder, cashew nuts, butter",
+    "instructions": ""
+  },
+  {
+    "name": "chana masala",
+    "ingredients": "chickpeas, tomato paste, garam masala, ginger, red onion, avocado oil",
+    "instructions": ""
+  },
+  {
+    "name": "chapati",
+    "ingredients": "whole wheat flour, olive oil, hot water, all purpose flour",
+    "instructions": ""
+  },
+  {
+    "name": "chicken razala",
+    "ingredients": "chicken, dahi, sesame seeds, garam masala powder, cashew nuts, saffron",
+    "instructions": ""
+  },
+  {
+    "name": "chicken tikka masala",
+    "ingredients": "naan bread, tomato sauce, skinless chicken breasts, heavy cream, garam masala",
+    "instructions": ""
+  },
+  {
+    "name": "chicken tikka",
+    "ingredients": "chicken, whole wheat bread, rice flour, garam masala powder, whole egg",
+    "instructions": ""
+  },
+  {
+    "name": "chole bhature",
+    "ingredients": "chole, bhatura, garam masala, bay leaf, cinnamon stick",
+    "instructions": ""
+  },
+  {
+    "name": "daal baati churma",
+    "ingredients": "moong dal, masoor dal, chana dal, wheat flour, almond",
+    "instructions": ""
+  },
+  {
+    "name": "daal puri",
+    "ingredients": "moong dal, garam masala powder, garlic, green chilli, all purpose flour",
+    "instructions": ""
+  },
+  {
+    "name": "dal makhani",
+    "ingredients": "red kidney beans, urad dal, cream, garam masala, chili powder",
+    "instructions": ""
+  },
+  {
+    "name": "dal tadka",
+    "ingredients": "pigeon peas, garam masala, ginger, red onion, kasuri methi",
+    "instructions": ""
+  },
+  {
+    "name": "dum aloo",
+    "ingredients": "baby potatoes, garam masala, cashew nuts, kasuri methi, tomatoes",
+    "instructions": ""
+  },
+  {
+    "name": "poha",
+    "ingredients": "beaten rice flakes, potato, curry leaves, green chilies, lemon juice",
+    "instructions": ""
+  },
+  {
+    "name": "fara",
+    "ingredients": "chana dal, whole wheat flour, arhar dal, white urad dal, garam masala powder",
+    "instructions": ""
+  },
+  {
+    "name": "kachori",
+    "ingredients": "moong dal, rava, garam masala, dough, fennel seeds",
+    "instructions": ""
+  },
+  {
+    "name": "kadai paneer",
+    "ingredients": "cottage cheese, bell peppers, gravy, garam masala, cashew nuts",
+    "instructions": ""
+  },
+  {
+    "name": "kadhi pakoda",
+    "ingredients": "besan, garam masala powder, gram flour, ginger, curry leaves",
+    "instructions": ""
+  },
+  {
+    "name": "karela bharta",
+    "ingredients": "bitter gourd, fennel, garam masala powder, chili powder, amchur powder",
+    "instructions": ""
+  },
+  {
+    "name": "khichdi",
+    "ingredients": "moong dal, green peas, ginger, tomato, green chili",
+    "instructions": ""
+  },
+  {
+    "name": "kofta",
+    "ingredients": "paneer, potato, cream, corn flour, garam masala",
+    "instructions": ""
+  },
+  {
+    "name": "kulfi falooda",
+    "ingredients": "rose syrup, falooda sev, mixed nuts, saffron, sugar",
+    "instructions": ""
+  },
+  {
+    "name": "lauki ke kofte",
+    "ingredients": "bottle gourd, garam masala powder, gram flour, ginger, chillies",
+    "instructions": ""
+  },
+  {
+    "name": "lauki ki subji",
+    "ingredients": "bottle gourd, coconut oil, garam masala, ginger, green chillies",
+    "instructions": ""
+  },
+  {
+    "name": "litti chokha",
+    "ingredients": "wheat flour, roasted gram flour, tomato, nigella seeds, chilli",
+    "instructions": ""
+  },
+  {
+    "name": "makki di roti sarson da saag",
+    "ingredients": "palak, makki atta, mustard green, garam masala, ginger",
+    "instructions": ""
+  },
+  {
+    "name": "misi roti",
+    "ingredients": "whole wheat flour, chickpea flour, green chilies",
+    "instructions": ""
+  },
+  {
+    "name": "mushroom do pyaza",
+    "ingredients": "mushroom, malai, garam masala, ginger, capsicum",
+    "instructions": ""
+  },
+  {
+    "name": "mushroom matar",
+    "ingredients": "canned coconut milk, frozen green peas, wild mushrooms, garam masala, tomatoes",
+    "instructions": ""
+  },
+  {
+    "name": "naan",
+    "ingredients": "whole wheat flour, honey, butter, garlic",
+    "instructions": ""
+  },
+  {
+    "name": "navrattan korma",
+    "ingredients": "green beans, potatoes, khus khus, low fat, garam masala powder",
+    "instructions": ""
+  },
+  {
+    "name": "palak paneer",
+    "ingredients": "cottage cheese, palak, cream, garam masala, butter",
+    "instructions": ""
+  },
+  {
+    "name": "paneer butter masala",
+    "ingredients": "paneer, whipping cream, garam masala, cashew nuts, butter",
+    "instructions": ""
+  },
+  {
+    "name": "paneer tikka masala",
+    "ingredients": "paneer, greek yogurt, tandoori masala, cream, bell pepper",
+    "instructions": ""
+  },
+  {
+    "name": "pani puri",
+    "ingredients": "kala chana, mashed potato, boondi, sev, lemon",
+    "instructions": ""
+  },
+  {
+    "name": "panjeeri",
+    "ingredients": "whole wheat flour, musk melon seeds, poppy seeds, edible gum, semolina",
+    "instructions": ""
+  },
+  {
+    "name": "papad",
+    "ingredients": "urad dal, sev, lemon juice, chopped tomatoes",
+    "instructions": ""
+  },
+  {
+    "name": "paratha",
+    "ingredients": "wheat flour, butter, potato, coriander",
+    "instructions": ""
+  },
+  {
+    "name": "pattor",
+    "ingredients": "arbi ke patte, sesame seeds, gur, bengal gram flour, imli",
+    "instructions": ""
+  },
+  {
+    "name": "pindi chana",
+    "ingredients": "fennel, tea bags, tomato, kasuri methi, cinnamon",
+    "instructions": ""
+  },
+  {
+    "name": "rajma chaval",
+    "ingredients": "red kidney beans, garam masala powder, ginger, tomato, mustard oil",
+    "instructions": ""
+  },
+  {
+    "name": "rongi",
+    "ingredients": "garam masala powder, tomato, kasuri methi, cinnamon, mustard oil",
+    "instructions": ""
+  },
+  {
+    "name": "samosa",
+    "ingredients": "potatoes, green peas, garam masala, ginger, dough",
+    "instructions": ""
+  },
+  {
+    "name": "sattu ki roti",
+    "ingredients": "sattu, atta, dough, filling, mustard oil",
+    "instructions": ""
+  },
+  {
+    "name": "shahi paneer",
+    "ingredients": "cottage cheese, malai, garam masala, ginger, tomato",
+    "instructions": ""
+  },
+  {
+    "name": "shahi tukra",
+    "ingredients": "rose water, milk, white bread slices, saffron, almonds",
+    "instructions": ""
+  },
+  {
+    "name": "vegetable jalfrezi",
+    "ingredients": "baby corn, french beans, garam masala, ginger, carrot",
+    "instructions": ""
+  },
+  {
+    "name": "tandoori chicken",
+    "ingredients": "greek yogurt, garam masala, kasuri methi, marinade, mustard oil",
+    "instructions": ""
+  },
+  {
+    "name": "tandoori fish tikka",
+    "ingredients": "chickpea flour, biryani masala powder, yogurt, fish fillets, green bell pepper",
+    "instructions": ""
+  },
+  {
+    "name": "attu",
+    "ingredients": "whole wheat flour, arhar dal, ginger, kala jeera, green chilli",
+    "instructions": ""
+  },
+  {
+    "name": "avial",
+    "ingredients": "raw banana, elephant foot yam, long beans, tindora, urad dal",
+    "instructions": ""
+  },
+  {
+    "name": "bisi bele bath",
+    "ingredients": "split pigeon peas, chana dal, urad dal, green peas, french beans",
+    "instructions": ""
+  },
+  {
+    "name": "currivepillai sadam",
+    "ingredients": "chana dal, urad dal, fresh coconut, sesame seeds, curry leaves",
+    "instructions": ""
+  },
+  {
+    "name": "dosa",
+    "ingredients": "chana dal, urad dal, whole urad dal, blend rice, rock salt",
+    "instructions": ""
+  },
+  {
+    "name": "idiappam",
+    "ingredients": "rice flour, hot water, grated coconut",
+    "instructions": ""
+  },
+  {
+    "name": "idli",
+    "ingredients": "split urad dal, urad dal, idli rice, thick poha, rock salt",
+    "instructions": ""
+  },
+  {
+    "name": "kanji",
+    "ingredients": "carrot, yellow mustard, red chilli, black salt",
+    "instructions": ""
+  },
+  {
+    "name": "kaara kozhambu",
+    "ingredients": "sesame oil, drumstick, tamarind paste, sambar powder, tomato",
+    "instructions": ""
+  },
+  {
+    "name": "keerai kootu",
+    "ingredients": "moong dal, chana dal, spinach, urad dal, coconut oil",
+    "instructions": ""
+  },
+  {
+    "name": "keerai masiyal",
+    "ingredients": "urad dal, curry leaves, sugar, mustard seeds, spinach",
+    "instructions": ""
+  },
+  {
+    "name": "keerai sadam",
+    "ingredients": "greens, tomato, mustard seeds, fenugreek seeds",
+    "instructions": ""
+  },
+  {
+    "name": "keerai poriyal",
+    "ingredients": "amaranth leaves, split urad dal, mustard seeds, grated coconut, red chili",
+    "instructions": ""
+  },
+  {
+    "name": "beef fry",
+    "ingredients": "beef, coconut, garam masala, curry leaves, green chilies, chili powder",
+    "instructions": ""
+  },
+  {
+    "name": "kootu",
+    "ingredients": "chana dal, urad dal, potato, beans, peas",
+    "instructions": ""
+  },
+  {
+    "name": "kos kootu",
+    "ingredients": "moong dal, chana dal, cabbage, tamarind, curry leaves",
+    "instructions": ""
+  },
+  {
+    "name": "koshambri",
+    "ingredients": "moong dal, cucumber, curry leaves, green chili, lemon juice",
+    "instructions": ""
+  },
+  {
+    "name": "kothamali sadam",
+    "ingredients": "chana dal, urad dal, gooseberry, raw rice, curry leaves",
+    "instructions": ""
+  },
+  {
+    "name": "kuzhakkattai",
+    "ingredients": "sesame oil, raw rice, jaggery, grated coconut",
+    "instructions": ""
+  },
+  {
+    "name": "kuzhambu",
+    "ingredients": "pearl onions, urad dal, drumsticks, tomato, curry leaves",
+    "instructions": ""
+  },
+  {
+    "name": "masala dosa",
+    "ingredients": "chana dal, urad dal, potatoes, idli rice, thick poha",
+    "instructions": ""
+  },
+  {
+    "name": "pachadi",
+    "ingredients": "coconut oil, cucumber, curd, curry leaves, mustard seeds",
+    "instructions": ""
+  },
+  {
+    "name": "paniyaram",
+    "ingredients": "yogurt, ginger, curry leaves, baking soda, green chilli",
+    "instructions": ""
+  },
+  {
+    "name": "papadum",
+    "ingredients": "lentils, black pepper, vegetable oil",
+    "instructions": ""
+  },
+  {
+    "name": "paravannam",
+    "ingredients": "raw rice,  jaggery, milk",
+    "instructions": ""
+  },
+  {
+    "name": "payasam",
+    "ingredients": "rice, cashew nuts, milk, raisins, sugar",
+    "instructions": ""
+  },
+  {
+    "name": "paruppu sadam",
+    "ingredients": "arhar dal, sambar powder, tomato, curry leaves, fennel seeds",
+    "instructions": ""
+  },
+  {
+    "name": "pesarattu",
+    "ingredients": "green moong beans, rice flour",
+    "instructions": ""
+  },
+  {
+    "name": "poriyal",
+    "ingredients": "chana dal, urad dal, beans, coconut, mustard",
+    "instructions": ""
+  },
+  {
+    "name": "puli sadam",
+    "ingredients": "urad dal, lemon, tamarind, cooked rice, curry leaves",
+    "instructions": ""
+  },
+  {
+    "name": "rasam",
+    "ingredients": "tomato, curry leaves, garlic, mustard seeds, hot water",
+    "instructions": ""
+  },
+  {
+    "name": "puttu",
+    "ingredients": "brown rice flour, sugar, grated coconut",
+    "instructions": ""
+  },
+  {
+    "name": "sambar",
+    "ingredients": "pigeon peas, eggplant, drumsticks, sambar powder, tamarind",
+    "instructions": ""
+  },
+  {
+    "name": "sandige",
+    "ingredients": "thin rice flakes, black sesame seeds, curry leaves",
+    "instructions": ""
+  },
+  {
+    "name": "sevai",
+    "ingredients": "sevai, parboiled rice, steamer",
+    "instructions": ""
+  },
+  {
+    "name": "thayir sadam",
+    "ingredients": "urad dal, curd, sesame oil, ginger, curry leaves, mustard seeds",
+    "instructions": ""
+  },
+  {
+    "name": "theeyal",
+    "ingredients": "coconut, whole red beans, masala, sesame oil, tamarind",
+    "instructions": ""
+  },
+  {
+    "name": "uttapam",
+    "ingredients": "chana dal, urad dal, thick poha, tomato, butter",
+    "instructions": ""
+  },
+  {
+    "name": "vada",
+    "ingredients": "urad dal, ginger, curry leaves, green chilies, black pepper",
+    "instructions": ""
+  },
+  {
+    "name": "chicken varuval",
+    "ingredients": "meat curry powder, chicken chunks, ginger, tomato, cinnamon",
+    "instructions": ""
+  },
+  {
+    "name": "upma",
+    "ingredients": "chana dal, urad dal, ginger, curry leaves, sugar",
+    "instructions": ""
+  },
+  {
+    "name": "amti",
+    "ingredients": "kala masala, arhar dal, curry leaves, mustard seeds, hot water",
+    "instructions": ""
+  },
+  {
+    "name": "zunka",
+    "ingredients": "gram flour, mustard, garlic, turmeric, red chilli",
+    "instructions": ""
+  },
+  {
+    "name": "kolim jawla",
+    "ingredients": "baingan, fish, coconut oil, fresh coconut, ginger",
+    "instructions": ""
+  },
+  {
+    "name": "saath",
+    "ingredients": "urad dal, potatoes, wheat flour, sooji",
+    "instructions": ""
+  },
+  {
+    "name": "bajri no rotlo",
+    "ingredients": "wheat flour, pearl millet flour, hot water",
+    "instructions": ""
+  },
+  {
+    "name": "coconut vadi",
+    "ingredients": "condensed milk, mawa, desiccated coconut, almonds, cashews",
+    "instructions": ""
+  },
+  {
+    "name": "bhakri",
+    "ingredients": "jowar flour, sesame seeds",
+    "instructions": ""
+  },
+  {
+    "name": "bombil fry",
+    "ingredients": "bombay duck, malvani masala, rice flour, bombay rava, green chilies",
+    "instructions": ""
+  },
+  {
+    "name": "chakali",
+    "ingredients": "rice flour, sesame, plain flour, turmeric, red chilli",
+    "instructions": ""
+  },
+  {
+    "name": "chevdo",
+    "ingredients": "citric acid, fry, raisins, sugar, chana daal",
+    "instructions": ""
+  },
+  {
+    "name": "chorafali",
+    "ingredients": "urad dal, bengal gram flour, dried mango, baking soda, black salt",
+    "instructions": ""
+  },
+  {
+    "name": "copra paak",
+    "ingredients": "condensed milk, nestle cream, coconut ice, red food coloring, desiccated coconut",
+    "instructions": ""
+  },
+  {
+    "name": "daal dhokli",
+    "ingredients": "whole wheat flour, dal, kokum, gur, bengal gram flour",
+    "instructions": ""
+  },
+  {
+    "name": "kutchi dabeli",
+    "ingredients": "pav, aloo, peanut, pomegranate, star anise",
+    "instructions": ""
+  },
+  {
+    "name": "dahi vada",
+    "ingredients": "urad dal, bhuna chana, garam masala, dates, tamarind",
+    "instructions": ""
+  },
+  {
+    "name": "dalithoy",
+    "ingredients": "arhar dal, coconut oil, curry leaves, mustard seeds, red chilli",
+    "instructions": ""
+  },
+  {
+    "name": "dhokla",
+    "ingredients": "rava, coconut, gram flour, mustard, sesame",
+    "instructions": ""
+  },
+  {
+    "name": "dudhi halwa",
+    "ingredients": "bottle gourd, green, raisins, sugar, clarified butter",
+    "instructions": ""
+  },
+  {
+    "name": "gatta curry",
+    "ingredients": "yogurt, besan, sauce, garam masala powder, gram flour",
+    "instructions": ""
+  },
+  {
+    "name": "gud papdi",
+    "ingredients": "wheat flour, jaggery, clarified butter, sliced almonds",
+    "instructions": ""
+  },
+  {
+    "name": "ghooghra",
+    "ingredients": "dry fruits, semolina, all purpose flour",
+    "instructions": ""
+  },
+  {
+    "name": "handwo",
+    "ingredients": "bottle gourd, chana dal, cabbage, urad dal, toor dal",
+    "instructions": ""
+  },
+  {
+    "name": "halvasan",
+    "ingredients": "whole wheat rava, chia seed, lemon, edible gum, litre milk",
+    "instructions": ""
+  },
+  {
+    "name": "jeera aloo",
+    "ingredients": "green chilies, lemon juice, chili powder, boiled potatoes",
+    "instructions": ""
+  },
+  {
+    "name": "kansar",
+    "ingredients": "wheat flour, cashews, rapeseed oil",
+    "instructions": ""
+  },
+  {
+    "name": "keri no ras",
+    "ingredients": "mango, sugar",
+    "instructions": ""
+  },
+  {
+    "name": "khakhra",
+    "ingredients": "whole wheat flour, low fat, bengal gram flour",
+    "instructions": ""
+  },
+  {
+    "name": "khandvi",
+    "ingredients": "green chili paste, white sesame seeds, gram flour, curry leaves, green chili",
+    "instructions": ""
+  },
+  {
+    "name": "kombdi vade",
+    "ingredients": "rice flour, urad dal, wheat flour, gram flour, turmeric",
+    "instructions": ""
+  },
+  {
+    "name": "laapsi",
+    "ingredients": "cinnamon, jaggery, clarified butter, dry roasted",
+    "instructions": ""
+  },
+  {
+    "name": "koshimbir",
+    "ingredients": "cucumber, carrot, tomatoes, cilantro",
+    "instructions": ""
+  },
+  {
+    "name": "methi na gota",
+    "ingredients": "rava, gram flour, lemon juice, turmeric, fenugreek leaves",
+    "instructions": ""
+  },
+  {
+    "name": "mohanthal",
+    "ingredients": "rose water, pistachio, badam, bengal gram flour, saffron",
+    "instructions": ""
+  },
+  {
+    "name": "muthiya",
+    "ingredients": "bottle gourd, whole wheat flour, rava, sesame seeds, bengal gram flour",
+    "instructions": ""
+  },
+  {
+    "name": "patra",
+    "ingredients": "arbi ke patte, sesame seeds, gur, bengal gram flour, imli",
+    "instructions": ""
+  },
+  {
+    "name": "pav bhaji",
+    "ingredients": "pav bhaji masala, gobi, potatoes, green peas, dinner rolls",
+    "instructions": ""
+  },
+  {
+    "name": "puri bhaji",
+    "ingredients": "aloo, urad dal, mustard, ginger, curry leaves",
+    "instructions": ""
+  },
+  {
+    "name": "sabudana khichadi",
+    "ingredients": "raw peanuts, sabudana, lemon, avocado oil, curry leaves, green chili",
+    "instructions": ""
+  },
+  {
+    "name": "sev khamani",
+    "ingredients": "khaman, pomegranate, sev, powdered sugar, garlic",
+    "instructions": ""
+  },
+  {
+    "name": "sev tameta",
+    "ingredients": "sev, ginger, tomato, sugar",
+    "instructions": ""
+  },
+  {
+    "name": "namakpara",
+    "ingredients": "wheat flour, baking soda, all purpose flour, black pepper, sunflower oil",
+    "instructions": ""
+  },
+  {
+    "name": "sukhdi",
+    "ingredients": "whole wheat flour, gur, clarified butter",
+    "instructions": ""
+  },
+  {
+    "name": "surnoli",
+    "ingredients": "rice flakes, yogurt, raw rice, jaggery, grated coconut",
+    "instructions": ""
+  },
+  {
+    "name": "thalipeeth",
+    "ingredients": "whole wheat flour, rice flour, pearl millet flour, sorghum flour, sesame seeds",
+    "instructions": ""
+  },
+  {
+    "name": "undhiyu",
+    "ingredients": "sweet potato, surti papdi, baby potatoes, valor papdi, green peas",
+    "instructions": ""
+  },
+  {
+    "name": "veg kolhapuri",
+    "ingredients": "gobi, potato, beans, khus khus, coconut",
+    "instructions": ""
+  },
+  {
+    "name": "vindaloo",
+    "ingredients": "chicken, coconut oil, wine vinegar, ginger, green, cinnamon",
+    "instructions": ""
+  },
+  {
+    "name": "lilva kachori",
+    "ingredients": "green garlic chutney, fresh green peas, ginger, lemon juice, plain flour",
+    "instructions": ""
+  },
+  {
+    "name": "mag dhokli",
+    "ingredients": "moong beans, jaggery, red chillies, oil, salt",
+    "instructions": ""
+  },
+  {
+    "name": "khichu",
+    "ingredients": "rice flour, sesame seeds, baking soda, peanut oil",
+    "instructions": ""
+  },
+  {
+    "name": "thepla",
+    "ingredients": "chickpea flour, methi leaves, jowar flour, wheat flour",
+    "instructions": ""
+  },
+  {
+    "name": "farsi puri",
+    "ingredients": "semolina, clarified butter, oil, white flour, black pepper",
+    "instructions": ""
+  },
+  {
+    "name": "khaman",
+    "ingredients": "yogurt, fresh coconut, sesame seeds, semolina, gram flour",
+    "instructions": ""
+  },
+  {
+    "name": "turiya patra vatana sabji",
+    "ingredients": "ridge gourd, baking soda, sugar, grated coconut, peas",
+    "instructions": ""
+  },
+  {
+    "name": "churma ladoo",
+    "ingredients": "whole wheat flour, khus khus, sesame seeds, dry coconut, gur",
+    "instructions": ""
+  },
+  {
+    "name": "cheera doi",
+    "ingredients": "rice, mango, curd",
+    "instructions": ""
+  },
+  {
+    "name": "gheela pitha",
+    "ingredients": "sticky rice, rice flour, jaggery, orange rind",
+    "instructions": ""
+  },
+  {
+    "name": "khar",
+    "ingredients": "raw papaya, panch phoran masala, nigella seeds, mustard oil, fennel seeds",
+    "instructions": ""
+  },
+  {
+    "name": "kumol sawul",
+    "ingredients": "rice, eggs, carrot, beetroot",
+    "instructions": ""
+  },
+  {
+    "name": "luchi",
+    "ingredients": "maida, vegetable oil",
+    "instructions": ""
+  },
+  {
+    "name": "alu pitika",
+    "ingredients": "potatoes, mustard oil, fish, green chillies",
+    "instructions": ""
+  },
+  {
+    "name": "masor tenga",
+    "ingredients": "ridge gourd, fish, lemon, tomatoes, mustard oil",
+    "instructions": ""
+  },
+  {
+    "name": "bengena pitika",
+    "ingredients": "brinjal, onions, salt, sesame seeds, coriander",
+    "instructions": ""
+  },
+  {
+    "name": "bilahi maas",
+    "ingredients": "potatoes, garam masala, tomatoes, mustard oil, bay leaf",
+    "instructions": ""
+  },
+  {
+    "name": "black rice",
+    "ingredients": "forbidden black rice, chicken, olive oil, slivered almonds, garlic powder",
+    "instructions": ""
+  },
+  {
+    "name": "bora sawul",
+    "ingredients": "biryani masala, mixed vegetables, yellow moong daal, whole red, mustard seeds",
+    "instructions": ""
+  },
+  {
+    "name": "brown rice",
+    "ingredients": "brown rice, soy sauce, olive oil",
+    "instructions": ""
+  },
+  {
+    "name": "chingri malai curry",
+    "ingredients": "coconut milk, lobster, fresh green chilli, ginger, red onion",
+    "instructions": ""
+  },
+  {
+    "name": "goja",
+    "ingredients": "baking soda, clarified butter, oil, all purpose flour",
+    "instructions": ""
+  },
+  {
+    "name": "hando guri",
+    "ingredients": "jaggery, raisins",
+    "instructions": ""
+  },
+  {
+    "name": "haq maas",
+    "ingredients": "lamb, garam masala powder, curd, turmeric, bay leaf",
+    "instructions": ""
+  },
+  {
+    "name": "chingri bhape",
+    "ingredients": "coconut, prawns, curd, mustard seed, green chili",
+    "instructions": ""
+  },
+  {
+    "name": "kabiraji",
+    "ingredients": "fish fillet, besan, lemon, mint, ginger",
+    "instructions": ""
+  },
+  {
+    "name": "khorisa",
+    "ingredients": "fermented bamboo shoot, potato, ginger, green, mustard oil",
+    "instructions": ""
+  },
+  {
+    "name": "koldil chicken",
+    "ingredients": "banana flower, chicken, green chili, mustard oil, lemon juice",
+    "instructions": ""
+  },
+  {
+    "name": "konir dom",
+    "ingredients": "aloo, tomatoes, mustard oil, bay leaf, cinnamon stick",
+    "instructions": ""
+  },
+  {
+    "name": "koldil duck",
+    "ingredients": "rice flour, mutton, banana, gram flour, olive oil, baking powder",
+    "instructions": ""
+  },
+  {
+    "name": "masor koni",
+    "ingredients": "fish roe, pumpkin flowers, mustard oil, turmeric, tomato",
+    "instructions": ""
+  },
+  {
+    "name": "mishti chholar dal",
+    "ingredients": "chana dal, fresh coconut, ginger, cinnamon, raisins",
+    "instructions": ""
+  },
+  {
+    "name": "pakhala",
+    "ingredients": "curd, cooked rice, curry leaves, dry chilli",
+    "instructions": ""
+  },
+  {
+    "name": "pani pitha",
+    "ingredients": "tea leaves, white sesame seeds, dry coconut, soaked rice",
+    "instructions": ""
+  },
+  {
+    "name": "payokh",
+    "ingredients": "basmati rice, rose water, sugar, clarified butter, cardamom pods",
+    "instructions": ""
+  },
+  {
+    "name": "prawn malai curry",
+    "ingredients": "coconut milk, prawns, garlic, turmeric, sugar",
+    "instructions": ""
+  },
+  {
+    "name": "red rice",
+    "ingredients": "red pepper, red onion, butter, watercress, olive oil",
+    "instructions": ""
+  },
+  {
+    "name": "shukto",
+    "ingredients": "green beans, bitter gourd, ridge gourd, banana, brinjal",
+    "instructions": ""
+  },
+  {
+    "name": "til pitha",
+    "ingredients": "glutinous rice, black sesame seeds, gur",
+    "instructions": ""
+  },
+  {
+    "name": "bebinca",
+    "ingredients": "coconut milk, egg yolks, clarified butter, all purpose flour",
+    "instructions": ""
+  },
+  {
+    "name": "shufta",
+    "ingredients": "cottage cheese, dry dates, dried rose petals, pistachio, badam",
+    "instructions": ""
+  },
+  {
+    "name": "mawa bati",
+    "ingredients": "milk powder, dry fruits, arrowroot powder, all purpose flour",
+    "instructions": ""
+  },
+  {
+    "name": "pinaca",
+    "ingredients": "brown rice, fennel seeds, grated coconut, black pepper, ginger powder",
+    "instructions": ""
+  }
+]

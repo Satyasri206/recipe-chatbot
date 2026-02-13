@@ -1,0 +1,15 @@
+base_model: llama3
+task_type: CAUSAL_LM
+
+lora:
+  r: 8
+  lora_alpha: 16
+  lora_dropout: 0.05
+  target_modules:
+    - q_proj
+    - v_proj
+
+training:
+  batch_size: 2
+  learning_rate: 2e-4
+  num_epochs: 3
