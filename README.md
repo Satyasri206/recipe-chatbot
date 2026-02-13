@@ -1,4 +1,4 @@
-🍽️ Recipe Chatbot
+# 🍽️ Recipe Chatbot
 
 FAISS + FastAPI + Ollama (LoRA-ready)
 
@@ -58,10 +58,10 @@ python -m venv env
 
 Activate:
 
-# Linux / macOS
+### Linux / macOS
 source env/bin/activate
 
-# Windows
+### Windows
 env\Scripts\activate
 
 2️⃣ Install Dependencies
